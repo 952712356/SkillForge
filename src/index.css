@@ -1,0 +1,67 @@
+﻿:root {
+  --text: #344054;
+  --heading-color: #111827;
+  --muted: #667085;
+  --app-bg: #f4f6f8;
+  --sidebar-bg: #ffffff;
+  --panel-bg: #ffffff;
+  --hover: #f1f5f9;
+  --border: #e4e7ec;
+  --border-strong: #cfd6df;
+  --code-bg: #f7f8fa;
+  --shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading-font: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 14px/145% var(--sans);
+  letter-spacing: 0;
+  color: var(--text);
+  background: var(--app-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1 {
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+h2 {
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+  font-size: 16px;
+  line-height: 1.25;
+}
+
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--mono);
+  border-radius: 4px;
+  color: var(--heading-color);
+  background: var(--code-bg);
+  padding: 3px 6px;
+  font-size: 12px;
+}
+
